@@ -1,0 +1,5 @@
+PalaceKai is a heading-only subset of I.Ngaan, generated with fontTools pyftsubset.
+(C) Dr. Hann-Tzong Wang, 1999-2004. (C) Ichiten Fonts Project, 2013-14.
+GNU General Public License version 2 or later. This subset is distributed under GPL version 3. See ../../LICENSE.
+Original font source: https://github.com/yuleshow/chinese-fonts/blob/master/I.Ngaan.ttf
+Subset command: pyftsubset I.Ngaan.ttf --text=七三上下丹之作元光兩出到北南原右含唐圍地城夜大宮尺尾屏左度座庭廊彩後從御復承抄接昂明晝暮材東架柱梁構標檐步殿照燎瓦的窗範網翼與色落行覆角質走轉道鋪門開間闕院雙面風飛高鳳龍 --name-IDs=* --output-file=palace-kai.ttf

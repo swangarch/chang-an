@@ -135,11 +135,6 @@ const labels={
  "步行速度，米每秒": "Walking speed in metres per second",
  "飞行速度，米每秒": "Flight speed in metres per second"
 }
-const key='daming-language',toggle=document.querySelector('#lang')
-let en=new URLSearchParams(location.search).get('lang')
-try{en=en||localStorage.getItem(key)}catch{}
-en=en==='en'
-const originals=new WeakMap()
 function translate(s){
  const k=s.trim()
  if(Object.hasOwn(labels,k))return s.replace(k,labels[k])
@@ -148,40 +143,67 @@ function translate(s){
  .replace(/当前位置无法落脚，已回到(.+)　·　WASD 行走/,(_,name)=>'Returned to '+(labels[name]||name)+' · WASD Walk')
  .replace('载入失败　','Load failed · ')
 }
+const key='daming-language',toggle=document.querySelector('#lang')
+const chars={"与":"與","东":"東","两":"兩","临":"臨","为":"為","书":"書","于":"於","从":"從","仪":"儀","会":"會","体":"體","侧":"側","关":"關","内":"內","净":"淨","减":"減","几":"幾","凤":"鳳","击":"擊","凿":"鑿","别":"別","动":"動","勋":"勳","区":"區","华":"華","单":"單","卫":"衛","厅":"廳","压":"壓","厢":"廂","参":"參","双":"雙","发":"發","后":"後","启":"啟","园":"園","围":"圍","图":"圖","场":"場","块":"塊","墙":"牆","处":"處","复":"復","头":"頭","夹":"夾","实":"實","宫":"宮","宽":"寬","寝":"寢","对":"對","导":"導","尝":"嘗","层":"層","属":"屬","岁":"歲","帘":"簾","并":"並","广":"廣","庐":"廬","庑":"廡","库":"庫","廪":"廩","开":"開","异":"異","当":"當","径":"徑","护":"護","报":"報","择":"擇","换":"換","据":"據","数":"數","断":"斷","无":"無","旧":"舊","时":"時","昼":"晝","显":"顯","晓":"曉","晕":"暈","暂":"暫","术":"術","机":"機","杀":"殺","条":"條","杨":"楊","构":"構","枢":"樞","标":"標","栌":"櫨","栏":"欄","树":"樹","栖":"棲","样":"樣","桥":"橋","棂":"櫺","楼":"樓","槛":"檻","横":"橫","檩":"檁","汉":"漢","没":"沒","测":"測","浏":"瀏","滚":"滾","灯":"燈","点":"點","状":"狀","献":"獻","环":"環","现":"現","瑶":"瑤","画":"畫","盘":"盤","砖":"磚","础":"礎","确":"確","离":"離","种":"種","筑":"築","简":"簡","约":"約","级":"級","纵":"縱","纹":"紋","线":"線","组":"組","细":"細","经":"經","结":"結","绕":"繞","绘":"繪","继":"繼","续":"續","维":"維","综":"綜","绿":"綠","缘":"緣","缝":"縫","缩":"縮","网":"網","罗":"羅","翘":"翹","脑":"腦","脚":"腳","舆":"輿","艺":"藝","节":"節","范":"範","莱":"萊","莲":"蓮","营":"營","补":"補","装":"裝","见":"見","观":"觀","视":"視","览":"覽","觉":"覺","触":"觸","计":"計","认":"認","讨":"討","让":"讓","议":"議","记":"記","论":"論","设":"設","证":"證","试":"試","该":"該","请":"請","读":"讀","败":"敗","质":"質","贯":"貫","资":"資","赋":"賦","车":"車","转":"轉","轮":"輪","轴":"軸","轻":"輕","载":"載","较":"較","边":"邊","迁":"遷","还":"還","这":"這","进":"進","连":"連","迹":"跡","选":"選","递":"遞","遗":"遺","邻":"鄰","采":"採","释":"釋","鉴":"鑒","钟":"鐘","铺":"鋪","锁":"鎖","错":"錯","键":"鍵","长":"長","门":"門","闭":"閉","间":"間","阁":"閣","阑":"闌","阔":"闊","阙":"闕","阴":"陰","阶":"階","陈":"陳","随":"隨","隐":"隱","页":"頁","顶":"頂","项":"項","预":"預","颜":"顏","额":"額","风":"風","飞":"飛","饰":"飾","馆":"館","驼":"駝","鸱":"鴟","鸾":"鸞","鸿":"鴻","齐":"齊","龙":"龍","台":"臺","游":"遊","余":"餘","准":"準","里":"裡","历":"歷"}
+const traditional=s=>s.replace(/[一-鿿]/g,c=>chars[c]||c)
+ .replaceAll('皇後','皇后').replaceAll('這里','這裡').replaceAll('斗拱','斗栱').replaceAll('台灣','臺灣')
+ .replaceAll('分鍾','分鐘').replaceAll('繪制','繪製').replaceAll('卷簾','捲簾').replaceAll('建築復雜','建築複雜').replaceAll('重復','重複').replaceAll('復核','覆核').replaceAll('乾欄','干欄').replaceAll('複原','復原')
+const requested=new URLSearchParams(location.search).get('lang')
+let saved
+try{saved=localStorage.getItem(key)}catch{}
+const pref=requested||saved||'zh'
+const study=!!document.querySelector('#hero')
+let lang=/^(zh[-_](hant|tw|hk|mo)|hant|tw|tc)/i.test(pref)?'zh-Hant':pref==='en'&&!study?'en':'zh'
+const originals=new WeakMap()
 function apply(node){
  const text=node.nodeType===3
  if(!text&&node.nodeType!==1)return
- if(node===toggle||node.parentNode===toggle||['SCRIPT','STYLE'].includes(node.nodeName)||['SCRIPT','STYLE'].includes(node.parentNode?.nodeName))return
- const val=text?node.data:node.getAttribute('aria-label')
- if(val){
-  const prev=originals.get(node)
-  const src=prev?.result===val?prev.src:val
-  const result=en?translate(src):src
-  originals.set(node,{src,result})
+ if((text?node.parentElement:node)?.closest('script,style,#lang'))return
+ let records=originals.get(node)
+ for(const name of text?['data']:['aria-label','alt','title','placeholder']){
+  const val=text?node.data:node.getAttribute(name)
+  if(!val)continue
+  if(!records){records={};originals.set(node,records)}
+  const prev=records[name],src=prev?.result===val?prev.src:val
+  const result=lang==='zh-Hant'?traditional(src):lang==='en'?translate(src):src
+  records[name]={src,result}
   if(val!==result){
    if(text)node.data=result
-   else node.setAttribute('aria-label',result)
+   else node.setAttribute(name,result)
   }
  }
  if(!text)node.childNodes.forEach(apply)
 }
-function update(){
- try{localStorage.setItem(key,en?'en':'zh')}catch{}
- document.documentElement.lang=en?'en':'zh-CN'
- toggle.textContent=en?'中文':'EN'
- toggle.lang=en?'zh-CN':'en'
+function update(change){
+ if(change||requested&&!study||requested&&pref!=='en')try{localStorage.setItem(key,lang)}catch{}
+ document.documentElement.lang=lang==='zh'?'zh-CN':lang
+ toggle.value=lang
  apply(document.documentElement)
+ if(study){
+  const axes=(document.querySelector('img[src*="axes"]')?.getAttribute('src').includes('assets/images')?'../assets/images/':'')+'axes'+(lang==='zh-Hant'?'-hant':'')+'.svg'
+  const img=document.querySelector('img[src*="axes"]')
+  if(img){img.src=axes;img.parentElement.href=axes}
+ }
+ if(change){
+  const u=new URL(location.href)
+  u.searchParams.set('lang',lang)
+  try{history.replaceState(null,'',u)}catch{}
+ }
+ for(const a of document.querySelectorAll('a[href]')){
+  const link=new URL(a.href)
+  if(link.origin===location.origin&&link.pathname.endsWith('.html')){
+   if(study&&!change&&pref==='en')continue
+   link.searchParams.set('lang',lang)
+   a.href=link.href
+  }
+ }
 }
-toggle.onclick=()=>{
- en=!en
- try{localStorage.setItem(key,en?'en':'zh')}catch{}
- update()
-}
-update()
+toggle.onchange=()=>{lang=toggle.value;update(true)}
+update(false)
 new MutationObserver(events=>{
  for(const e of events){
   if(e.type==='childList')e.addedNodes.forEach(apply)
-  else if(e.type==='attributes')apply(e.target)
+  else apply(e.target)
  }
-}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-label']})
+}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','alt','title','placeholder']})
 })()

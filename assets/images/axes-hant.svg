@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670">
+<title>含元殿與翔鸞、棲鳳二閣 · V17 尺度推演</title>
+<style>text{font-family:"Kaiti TC","Noto Serif CJK TC",serif;fill:#362e26;font-size:21px;text-anchor:middle}.dim{font:19px system-ui;fill:#993e28}.bay{fill:#667d76;stroke:#375651;stroke-width:1.5}.axis{stroke:#b66b4b;stroke-dasharray:6 5;fill:none}.small{font-size:17px}</style>
+<rect width="1200" height="670" fill="#f7f1e4"/>
+<text x="600" y="46" style="font-size:29px">含元殿　·　兩翼尺度推演</text>
+<text x="600" y="80" class="small">北 ↑　　單位為米　　以主殿中心為原點　　圖中省略龍尾道與下層大臺</text>
+<g transform="translate(600 230) scale(5)">
+<rect x="-38.35" width="76.7" y="-21" height="42" fill="#e1d4bc"/>
+<rect x="-34.95" y="-14.11" width="69.9" height="28.22" class="bay"/>
+<g id="wing">
+<path d="M38.35 -3.5H72.75V3.5H38.35Z M72.75 -8.5H95.25V8.5H72.75Z M81.25 8.5H86.75V45H81.25Z M71 45H111V67H71Z" fill="#e1d4bc" stroke="#95816c" stroke-width=".28"/>
+<path d="M75 49.5H93V62.5H75Z M93 51.35H101.35V60.65H93Z M101.35 52.2H108V59.8H101.35Z" fill="#ac5037"/>
+<path d="M75 62.5H93V60.65H101.35V59.8H108V64H75Z" fill="#d59257"/>
+</g><use href="#wing" transform="scale(-1 1)"/>
+</g>
+<path d="M180 110V568M1020 110V568M600 103V545M65 230H1134M65 510H1134" class="axis"/>
+<path d="M180 132H1020M1117 230V510M225 478V592M975 478V592M225 581H975" stroke="#9e472d" fill="none" stroke-width="1.5"/>
+<text x="390" y="123" class="dim">84</text><text x="810" y="123" class="dim">84</text>
+<text x="1151" y="377" class="dim">56</text>
+<text x="600" y="238" style="fill:white">含 元 殿</text>
+<text x="180" y="206">角樓</text><text x="1020" y="206">角樓</text>
+<text x="320" y="199" class="small">橫廊臺寬 7</text><text x="884" y="199" class="small">橫廊臺寬 7</text>
+<text x="275" y="372" class="small">縱廊臺寬 5.5</text><text x="925" y="372" class="small">縱廊臺寬 5.5</text>
+<text x="180" y="439">棲鳳閣</text><text x="1020" y="439">翔鸞閣</text>
+<text x="600" y="570" class="dim">兩座母闕臺內緣淨距 150（推定）</text>
+<text x="600" y="631" class="small">母闕臺體約 18 × 13　·　兩軸相距 168　·　向南前出 56 沿用模型假設　·　非遺址測繪圖</text>
+</svg>

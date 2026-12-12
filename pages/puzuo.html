@@ -3,8 +3,14 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 60% 48%,#fffdf3,#e5dfce);color:#403527;font:15px/1.6 system-ui}canvas{display:block;touch-action:none}header,section,footer{position:fixed;left:4%;z-index:2}header{top:4%;pointer-events:none}h1{font:30px Songti SC,serif;letter-spacing:3px;margin:6px 0}small,a{color:#943b24}section{bottom:5%;padding:16px;background:#fffcf1ec;border:1px solid #cfc5b2;max-width:92vw;width:320px;border-radius:6px}select,button{padding:7px;border:1px solid #ac9f85;color:inherit;background:transparent;font:inherit;border-radius:4px}select{width:100%}button{cursor:pointer}button:hover{background:#e2d5b9}input{accent-color:#a03c21;width:68%;vertical-align:middle}footer{left:auto;right:4%;bottom:5%}p{margin:8px 0}a{margin-right:12px}#size{font-size:13px} @media(max-width:740px){h1{font-size:23px}header{top:1%}section{bottom:6%;padding:8px}footer{bottom:1%}small{font-size:11px}}
 #lang{color:#372a1f;background:#efdbb3;border:0;padding:7px 10px;cursor:pointer;border-radius:4px}html[lang=en] h1{letter-spacing:1px;font-size:26px}html[lang=en] small{letter-spacing:1px}html[lang=en] footer{max-width:calc(100vw - 325px);overflow:auto}html[lang=en] footer button,html[lang=en] footer a{padding:8px}html[lang=en] #timeline{width:min(485px,96vw)}html[lang=en] #timeline div{flex-wrap:wrap}
 @media(max-width:1100px){html[lang=en] footer{max-width:95vw}html[lang=en] header{display:none}}
+</style><style id="palace-type">
+@font-face{font-family:PalaceKai;src:url('../assets/fonts/palace-kai.ttf') format('truetype');font-display:swap}
+#lang{flex:none;min-width:4.7em;padding:6px;color:#38251a;background:#efdbb3;border:0;border-radius:4px;cursor:pointer;font:14px system-ui}
+html[lang=zh-CN] :is(h1,h2){font-family:"Kaiti SC",STKaiti,KaiTi,serif}
+html[lang=zh-Hant] :is(h1,h2,h1 b){font-family:PalaceKai,"Kaiti TC",DFKai-SB,serif;font-weight:400}
+html[lang=zh-Hant] :is(body,button,select,dialog){font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
 </style>
 <header><small>大明宫　/　含元殿　·　正阶柱头　06</small><h1>七铺作　双抄双下昂</h1><small>复原推演　｜　每跳 792 mm　·　四跳 3168 mm</small></header>
 <section><select id="parts" aria-label="构件"></select><p id="size">正在载入模型</p><label>分层展开　<input type="range" min="0" max="100" value="0"></label><p><button id="reset">整体</button> <button id="side">侧视</button> <button id="front">正视</button> <button id="alone">单看此件</button></p><small>点选构件查看包围尺寸，拖动旋转，滚轮缩放。</small></section>
-<footer><button id="lang" type="button" lang="en">EN</button><a href="study.html">考据与尺度</a><a href="../index.html">回到宫城 ↗</a></footer>
-<script src="../assets/js/locale.js"></script><script src="../assets/js/puzuo-view.js"></script></html>
+<footer><select id="lang" aria-label="语言 / 語言 / Language"><option value="zh" lang="zh-CN">简体</option><option value="zh-Hant" lang="zh-Hant">繁體</option><option value="en" lang="en">EN</option></select><a href="study.html">考据与尺度</a><a href="../index.html">回到宫城 ↗</a></footer>
+<script src="../assets/js/locale.js?v=7b60b45d49"></script><script src="../assets/js/puzuo-view.js"></script></html>

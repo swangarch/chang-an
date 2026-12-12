@@ -10,8 +10,14 @@
 #compare:focus-within{outline:2px solid #88452d}
 #compare i{position:absolute;top:50%;left:var(--cut);transform:translate(-50%,-50%);line-height:38px;text-align:center;width:38px;border-radius:50%;background:#fff9e2;color:#593629;z-index:1;font-style:normal}
 #location{padding:5px 12px;background:#fff9ee;color:#4b3324;border:1px solid #ae9880;font:inherit}
+</style><style id="palace-type">
+@font-face{font-family:PalaceKai;src:url('../assets/fonts/palace-kai.ttf') format('truetype');font-display:swap}
+#lang{flex:none;min-width:4.7em;padding:6px;color:#38251a;background:#efdbb3;border:0;border-radius:4px;cursor:pointer;font:14px system-ui}
+html[lang=zh-CN] :is(h1,h2){font-family:"Kaiti SC",STKaiti,KaiTi,serif}
+html[lang=zh-Hant] :is(h1,h2,h1 b){font-family:PalaceKai,"Kaiti TC",DFKai-SB,serif;font-weight:400}
+html[lang=zh-Hant] :is(body,button,select,dialog){font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
 </style>
-<header><h1>含元殿　构架与尺度</h1><a href="../index.html">进入 Three.js 漫游 ↗</a></header><section><small>17　/　含元殿北庭</small><h2>从北庭走到御座屏风后</h2>
+<header><h1>含元殿　构架与尺度</h1><a href="../index.html">进入 Three.js 漫游 ↗</a><select id="lang" aria-label="语言 / 語言 / Language"><option value="zh" lang="zh-CN">简体</option><option value="zh-Hant" lang="zh-Hant">繁體</option></select></header><section><small>17　/　含元殿北庭</small><h2>从北庭走到御座屏风后</h2>
 <nav><a href="../index.html#rear">北立面 ↗</a><a href="../index.html#walk-15">东慢道上殿 ↗</a><a href="../index.html#walk-17">屏后廊 ↗</a></nav>
 <img src="../assets/images/rear-4.jpg" alt="含元殿两条慢道和北庭">
 <aside><img src="../assets/images/rear-2.jpg" alt="北门入口"><img src="../assets/images/rear-3.jpg" alt="屏风后的通廊"></aside>
@@ -97,4 +103,4 @@ document.querySelector('#location').onchange=e=>{
 <script>
 const notes=['沿柱列布置大栿、递短梁与叉手，脊槫位于中线。两侧斜向收角的是隅木。','由各道槫的位置控制椽列。角部采用放射式简化，保留檐部起翘。','铺灰瓦，以少量绿色剪边。两端鸱尾使用连续曲面，尾尖向脊内收。']
 document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{document.querySelector('.on').classList.remove('on');b.classList.add('on');document.querySelector('#hero').src='../assets/images/stage-'+(i+1)+'-1.jpg';document.querySelector('#note').textContent=notes[i]})
-</script></html>
+</script><script src="../assets/js/locale.js?v=7b60b45d49"></script></html>
