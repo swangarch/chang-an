@@ -1,48 +1,23 @@
 # 长安 · 大明宫
 
-[English](README.en.md)　·　[进入大明宫](https://swangarch.github.io/chang-an/)
+[进入大明宫](https://swangarch.github.io/chang-an/) · [轻量预览](https://swangarch.github.io/chang-an/?lite=1) · [English](README.en.md)
 
-在线地址　https://swangarch.github.io/chang-an/
+《长安 · 大明宫》是一个基于 Three.js 的唐代宫城三维复原项目。你可以在浏览器中沿御道步入大明宫，从地面感受殿宇与台基的尺度，也可以飞到宫城上空，俯瞰朝殿、官署与北苑之间的空间关系。
 
-沿御道从丹凤门走到含元殿，登上龙尾道，或飞到太液池上空看夜景。宫城用 Three.js 实时渲染。首页先显示约 2.3 MB 的可旋转三维预览，再自动加载约 88 MB 的完整场景。使用[轻量预览](https://swangarch.github.io/chang-an/?lite=1)可以手动决定何时加载完整版。步行、飞行、夜景和巡游需要完整版。建议使用支持 WebGL 2 的桌面浏览器。
+![从北庭望向含元殿与两侧慢道](assets/images/rear-4.jpg)
 
-[步行登阶](https://swangarch.github.io/chang-an/#walk) · [自由飞行](https://swangarch.github.io/chang-an/#fly) · [太液池夜景](https://swangarch.github.io/chang-an/#lake) · [斗栱拆解](https://swangarch.github.io/chang-an/pages/puzuo.html) · [建筑考据](https://swangarch.github.io/chang-an/pages/study.html)
+## 漫游宫城
 
-## 从含元殿背面开始
+从[丹凤门](https://swangarch.github.io/chang-an/#gate)向北，沿御道抵达含元殿，循龙尾道登上殿前高台。绕到[含元殿北庭](https://swangarch.github.io/chang-an/#rear)，可以沿慢道上殿，穿过北门，走进屏风后的通廊。
 
-[殿后全景](https://swangarch.github.io/chang-an/#rear) · [东慢道上殿](https://swangarch.github.io/chang-an/#walk-15) · [屏风后通廊](https://swangarch.github.io/chang-an/#walk-17) · [官署](https://swangarch.github.io/chang-an/#offices) · [北苑](https://swangarch.github.io/chang-an/#north)
+继续向北，途经宣政殿与麟德殿，宫苑的景致逐渐从开阔的朝会广场转为临水的亭阁与回廊。通过时间轴，你可以在同一视角观察日影移动，也可以在入夜后看[太液池畔](https://swangarch.github.io/chang-an/#lake)的灯火与画舫。
 
-从东慢道向南走，穿北门后沿屏风向西，可以从另一扇北门下殿。点击「宫苑图」可选择 13 个地点。步行模式提供 24 个起点，实时巡游共 17 个镜头。
+## 建筑与复原依据
 
-![含元殿北庭与慢道](assets/images/rear-4.jpg)
+宫城布局与主要建筑尺度参考了[何岁利关于大明宫考古与宫城布局的研究](https://img.dpm.org.cn/Uploads/file/2025/07/17/1752722606mrRKbMRSX218986.pdf)等资料。遗址证据尚不足以确定的院落边界、木构细部、建筑色彩与夜间照明，采用推测性复原。
 
-北门与屏后廊参考[杨鸿勋的复原研究](https://m.sohu.com/a/419447405_501362/)。新增的 63 组院落、721 处建筑单元是模型统计，含推测性布置。
+[建筑考据](https://swangarch.github.io/chang-an/pages/study.html)介绍复原方案的依据与取舍。[斗栱拆解](https://swangarch.github.io/chang-an/pages/puzuo.html)可以单独查看柱头与屋檐之间各层木构件的组合方式。
 
-## 漫游操作
+## 许可证
 
-|操作|按键或入口|
-|---|---|
-|自动巡游|点击「巡游」|
-|步行 / 飞行|G / F，速度可以分别调节|
-|移动与转头|WASD 移动，拖动鼠标转头，Shift 加速|
-|飞行升降|E 上升，Q 下降|
-|时间轴 / 切换昼夜|T / N|
-|开合丹凤门|M|
-|回到起点 / 退出漫游模式|R / Esc|
-
-## 复原范围
-
-宫殿位置与尺度参考[何岁利《唐大明宫考古新成果与宫城建筑布局》](https://img.dpm.org.cn/Uploads/file/2025/07/17/1752722606mrRKbMRSX218986.pdf)等资料。遗址证据无法确定的院落边界、木构细部、色彩和灯光采用推演方案。场景不能代替考古测绘图。
-
-## 网站目录
-
-|路径|内容|
-|---|---|
-|index.html|三维漫游首页|
-|pages/|建筑考据、斗栱交互页|
-|assets/js/|浏览器运行脚本和语言切换|
-|assets/scene/|按顺序加载的压缩模型分片|
-|assets/images/|配图、平面图与构件对照|
-|404.html|旧链接兼容与返回首页入口|
-
-仓库只包含静态网站。可在仓库根目录运行 `python3 -m http.server 8080`，访问 [本地预览](http://localhost:8080/)。发布时将完整目录推送至 gh-pages 分支根目录，保留 .nojekyll。
+本项目采用 [GNU 通用公共许可证第 3 版](LICENSE)（GPL-3.0-only）。第三方组件保留各自的许可证。

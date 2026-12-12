@@ -1,48 +1,23 @@
 # Chang’an · Daming Palace
 
-[简体中文](README.md)　·　[Enter the palace](https://swangarch.github.io/chang-an/?lang=en)
+[Enter the palace](https://swangarch.github.io/chang-an/?lang=en) · [Lightweight preview](https://swangarch.github.io/chang-an/?lang=en&lite=1) · [简体中文](README.md)
 
-Live site　https://swangarch.github.io/chang-an/
+Chang’an · Daming Palace is an interactive reconstruction of the Tang dynasty palace complex, built with Three.js. Walk the imperial avenue to see how the halls rise above their terraces, or fly over the palace to trace the connections between the ceremonial courts, government offices and northern gardens.
 
-Walk the imperial avenue from Danfeng Gate to Hanyuan Hall, climb the Dragon Tail Ramps, or fly over Taiye Pool at night. Three.js renders the palace in real time. An interactive 2.3 MB preview appears first, followed by the full 88 MB scene. Use [preview only](https://swangarch.github.io/chang-an/?lang=en&lite=1) to defer the full download until you want to walk, fly, switch to night or take the tour. A desktop browser with WebGL 2 is recommended.
+![Hanyuan Hall and its access ramps seen from the north court](assets/images/rear-4.jpg)
 
-[Walk](https://swangarch.github.io/chang-an/?lang=en#walk) · [Fly](https://swangarch.github.io/chang-an/?lang=en#fly) · [Taiye Pool at night](https://swangarch.github.io/chang-an/?lang=en#lake) · [Bracket assembly](https://swangarch.github.io/chang-an/pages/puzuo.html?lang=en) · [Architectural notes in Chinese](https://swangarch.github.io/chang-an/pages/study.html)
+## Explore the palace
 
-## Behind Hanyuan Hall
+Head north from [Danfeng Gate](https://swangarch.github.io/chang-an/?lang=en#gate) along the imperial avenue and climb the Dragon Tail Ramps to the terrace in front of Hanyuan Hall. In the [north court](https://swangarch.github.io/chang-an/?lang=en#rear), a gentler ramp leads to a rear entrance and a passage behind the hall’s screens.
 
-[North court](https://swangarch.github.io/chang-an/?lang=en#rear) · [East ramp](https://swangarch.github.io/chang-an/?lang=en#walk-15) · [Screen passage](https://swangarch.github.io/chang-an/?lang=en#walk-17) · [Ministries](https://swangarch.github.io/chang-an/?lang=en#offices) · [North gardens](https://swangarch.github.io/chang-an/?lang=en#north)
+Farther north, beyond Xuanzheng Hall and Linde Hall, open ceremonial courts give way to waterside pavilions and covered walkways. Use the timeline to watch shadows move across the grounds from a fixed viewpoint, or visit [Taiye Pool](https://swangarch.github.io/chang-an/?lang=en#lake) after dark to see the lights along the shore and the painted boats on the water.
 
-Climb the east ramp, enter through the north portal and follow the passage west behind the screens. The other portal leads back down to the court. Open Map to visit 13 locations. Walking mode has 24 starting points and the guided tour has 17 shots.
+## Architecture and evidence
 
-![Hanyuan Hall from the north](assets/images/rear-4.jpg)
+The layout and dimensions of the principal buildings draw on archaeological research, including [He Suili’s study of Daming Palace](https://img.dpm.org.cn/Uploads/file/2025/07/17/1752722606mrRKbMRSX218986.pdf). Where evidence is incomplete, courtyard boundaries, timber details, colours and night lighting reflect the project’s interpretation.
 
-The twin portals and passage follow [Yang Hongxun’s interpretation](https://m.sohu.com/a/419447405_501362/). The 63 new compounds and 721 building units are model counts. Many placements are conjectural.
+The [architectural notes](https://swangarch.github.io/chang-an/pages/study.html) explain the reconstruction choices in Chinese. The [interactive dougong model](https://swangarch.github.io/chang-an/pages/puzuo.html?lang=en) shows how the layers of timber brackets fit together between the columns and the eaves.
 
-## Controls
+## License
 
-|Action|Control|
-|---|---|
-|Guided tour|Select Tour|
-|Walk / fly|G / F with separate speed controls|
-|Move and look around|WASD, drag to look, Shift to move faster|
-|Ascend / descend in flight|E / Q|
-|Timeline / toggle day and night|T / N|
-|Open or close Danfeng Gate|M|
-|Reset position / leave navigation mode|R / Esc|
-
-## Reconstruction
-
-The layout draws on [He Suili’s study of Daming Palace archaeology](https://img.dpm.org.cn/Uploads/file/2025/07/17/1752722606mrRKbMRSX218986.pdf). Courtyard boundaries, timber details, colours and illumination are interpretive where evidence is incomplete. The scene is unsuitable for archaeological measurements.
-
-## Site layout
-
-|Path|Contents|
-|---|---|
-|index.html|Interactive palace|
-|pages/|Architectural notes and bracket viewer|
-|assets/js/|Browser scripts and language controls|
-|assets/scene/|Ordered compressed model chunks|
-|assets/images/|Views, plans and detail studies|
-|404.html|Legacy link redirects and home link|
-
-This repository contains the static site only. Run `python3 -m http.server 8080` from its root and open the [local preview](http://localhost:8080/). Publish the entire site at the root of the gh-pages branch, including .nojekyll.
+This project is licensed under the [GNU General Public License, version 3 only](LICENSE) (GPL-3.0-only). Third-party components retain their respective licenses.
