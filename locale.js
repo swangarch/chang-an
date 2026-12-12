@@ -1,0 +1,186 @@
+(()=>{
+const labels={
+ "三出阙":"Triple towers",
+ "丹凤门与三出阙":"Danfeng Gate and the paired towers",
+ "按 M 开关五道城门。站在门扇行程内时会暂停，离开后继续。点三出阙看两翼母阙与子阙。灯位、门扇细节和阙楼尺度均为推演。":"M opens or closes all five gateways. Move clear of the doors to resume motion. Select Triple towers to see the stepped wings. The lighting, doors and dimensions are interpretations.",
+ "开城门 · M":"Open gates · M","关城门 · M":"Close gates · M","请让开门扇 · M":"Step clear · M",
+ "高窗":"High windows",
+ "长安 · 大明宫": "Chang’an · Daming Palace",
+ "唐": "Tang",
+ "大明宫": "Daming Palace",
+ "长安　/　宫城复原研究　15": "Chang’an　/　Reconstruction study　15",
+ "飞行 · F": "Fly · F",
+ "步行 · G": "Walk · G",
+ "退出": "Exit",
+ "速度": "Speed",
+ "重置": "Reset",
+ "−15 分": "−15 min",
+ "▷ 播放": "▷ Play",
+ "+15 分": "+15 min",
+ "破晓": "Dawn",
+ "晨光": "Morning",
+ "正午": "Noon",
+ "夕照": "Sunset",
+ "初灯": "Dusk",
+ "入夜": "Night",
+ "子夜": "Midnight",
+ "时间轴 · T": "Time · T",
+ "☾ 夜景 · N": "☾ Night · N",
+ "拆看斗栱": "Brackets",
+ "完整建筑": "Full model",
+ "揭瓦看椽": "Expose rafters",
+ "梁架与檩": "Beams & purlins",
+ "柱网与铺作": "Columns & brackets",
+ "完整影片": "Full film",
+ "▷ 巡游": "▷ Tour",
+ "复原依据": "Research",
+ "步行起点": "Start point",
+ "回起点": "Restart",
+ "降": "Down",
+ "升": "Up",
+ "载入宫城…": "Loading the palace…",
+ "昼夜与门窗": "Time and windows",
+ "按 T 展开时间轴，可按分钟选择时刻或播放一天，收起即暂停。按 N 在当前视角切换日夜，巡游中也可使用。阁楼间隔开窗，栏杆、卷帘、月光、灯具和亮窗为场景推演。含元殿上下檐之间设南面十一组、东西各两组高窗。三组中央留空。数量和位置属推演，不代表确认有完整二楼。含元殿南面采用槅扇推演，中间三间开门，左右各三间闭合，两端设直棂窗。前檐敞开的方案同样见于复原研究。": "Press T to choose a minute or play a full day. Closing the timeline pauses playback. N switches between day and night, including during a tour. Open upper bays, railings, rolled blinds and lighting are artistic interpretations. Hanyuan Hall has eleven groups of high windows to the south and two on each side. Three centre panels are open. Their placement is interpretive and does not establish a second floor. At ground level, the hall has three central bays open, three closed on either side and vertical lattice windows at both ends. An open frontage is another possible reconstruction.",
+ "飞行与步行": "Flying and walking",
+ "按 F 自由飞行，Q 下降、E 上升。按 G 尝试在下方落脚，无法落脚时回到步行起点。左侧滑块分别设置两种模式的速度，按 Shift 临时加速，步行模式最高 50 米/秒。点「步行」或按 G，底部可换起点。WASD 移动，拖动画面转头，Shift 快走，R 回起点，Esc 退出。触屏用左下方向键和右手拖动。上下台阶自动跟随踏面。水面与高台边缘限制通行，隐藏的建筑仍保留碰撞。": "Press F to fly, Q to descend and E to rise. G lands on a walkable surface or returns you to a starting point. Each mode has a speed slider. Shift accelerates, up to 50 m/s on foot. Choose a start point below. Move with WASD, drag to look, R to reset and Esc to exit. On touchscreens use the arrows and drag to turn. Stairs follow the steps. Water and high ledges restrict movement. Hidden buildings retain collision.",
+ "材质与色彩": "Materials and colour",
+ "含元殿山墙与后墙取白灰面，木柱以朱色为主。广场与御道用土面，龙尾道斜坡用莲花砖，转台用素面方砖，石阶用灰石。纹样和颜色为复原推定。": "Hanyuan Hall features pale plaster and vermilion columns. The court and imperial road use earthen surfaces. The ramps have lotus bricks, the landings plain pavers and the steps grey stone. Patterns and colours are interpretations.",
+ "查看门窗、夜景与材质": "Views and materials (Chinese)",
+ "复原范围": "Scope",
+ "以盛唐为视觉参照，综合多期遗址，未锁定某年。中轴相对间距、含元殿台基与渠桥有文献依据。含元殿取改筑后的两翼盘道，正南无登殿长阶。麟德殿采用上下重台、三殿与北附殿相连的解释。直角折坡和方形歇台是对左右盘道的推演。参考佛光寺东大殿作朱白阑额和燕尾纹。屋架按柱网生成，未复原全部榫卯。选“木架”可查看去瓦后的含元殿，右上角可切换层次。春景、人物、游舟与桥为艺术配景。外围墙线、院落、池岸与植被为示意，未复原全部宫门或室内陈设。": "The model draws on several phases of the palace, with the High Tang as its visual reference. The central axis, terraces and canal bridges follow research. The two flanking ramps represent a later arrangement, with no long central staircase. The right-angle turns and landings are interpretive. Linde Hall uses two terraces, three connected halls and a northern annex. The East Hall of Foguang Temple informed the painted beams. Select Timber frame to expose rafters. Some joinery, furnishings and gates are omitted. People, boats, gardens and the outer landscape are illustrative.",
+ "拖动旋转，右键平移，滚轮缩放。按 W A S D 飞行，Q E 升降，Shift 加速。移动后拖动转头，点地点恢复环绕。按 H 隐藏界面。": "Drag to orbit, right-drag to pan and scroll to zoom. WASD starts flight. Drag to look and select a view to orbit again. Press H to hide controls.",
+ "安家瑶 · 龙尾道发掘 ↗": "An Jiayao · Ramp excavations ↗",
+ "何岁利 · 宫城布局研究 ↗": "He Suili · Palace layout ↗",
+ "关闭": "Close",
+ "漫游模式": "Movement",
+ "昼夜时间轴": "Time of day",
+ "收起时间轴": "Close timeline",
+ "时刻": "Time",
+ "构架层次": "Structure",
+ "前进": "Forward",
+ "向左": "Left",
+ "后退": "Back",
+ "向右": "Right",
+ "含元殿 · 正阶柱头铺作": "Hanyuan Hall · Column-head brackets",
+ "大明宫　/　含元殿　·　正阶柱头　06": "Daming Palace　/　Hanyuan Hall　06",
+ "七铺作　双抄双下昂": "Seven-tier bracket set",
+ "复原推演　｜　每跳 792 mm　·　四跳 3168 mm": "Two cantilever arms and two inclined arms · 792 mm per step · 3168 mm total",
+ "正在载入模型": "Loading model…",
+ "分层展开": "Explode",
+ "整体": "Reset",
+ "侧视": "Side",
+ "正视": "Front",
+ "单看此件": "Isolate",
+ "点选构件查看包围尺寸，拖动旋转，滚轮缩放。": "Select a component for dimensions. Drag to orbit and scroll to zoom.",
+ "构件 GLB": "GLB model",
+ "考据与尺度": "Research (Chinese)",
+ "回到宫城 ↗": "Palace ↗",
+ "构件": "Component",
+ "含元殿": "Hanyuan Hall",
+ "丹墀": "Court",
+ "木架": "Timber frame",
+ "鸱尾": "Ridge finial",
+ "飞廊": "Gallery",
+ "丹凤门": "Danfeng Gate",
+ "宣政殿": "Xuanzheng Hall",
+ "紫宸殿": "Zichen Hall",
+ "麟德殿": "Linde Hall",
+ "太液池": "Taiye Pool",
+ "龙尾道": "Dragon Tail Ramps",
+ "东亭": "East Pavilion",
+ "柱头": "Column head",
+ "转角": "Corner",
+ "南立面": "South façade",
+ "楼阁": "Tower",
+ "全宫": "Palace plan",
+ "含元殿石阶": "Hanyuan steps",
+ "东龙尾道": "East ramp",
+ "西龙尾道": "West ramp",
+ "太液池桥": "Taiye Bridge",
+ "含元殿东山墙": "East gable",
+ "龙尾道莲花砖": "Lotus paving",
+ "御道土面": "Imperial road",
+ "麟德殿南廊": "Linde gallery",
+ "含元殿南门": "South entrance",
+ "栌斗": "Base block",
+ "泥道栱": "Wall arm",
+ "散斗": "Small block",
+ "慢栱": "Long arm",
+ "交互斗": "Cross block",
+ "令栱": "Outer arm",
+ "下昂1": "Inclined arm 1",
+ "下昂2": "Inclined arm 2",
+ "华栱1": "Cantilever 1",
+ "华栱2": "Cantilever 2",
+ "承昂枋1": "Support beam 1",
+ "承昂枋2": "Support beam 2",
+ "瓜子栱": "Short arm",
+ "罗汉枋": "Tie beam",
+ "耍头": "Projecting head",
+ "齐心斗": "Centre block",
+ "载入失败": "Load failed",
+ "解压宫城与材质…": "Unpacking palace and materials…",
+ "载入建筑构件…": "Loading structures…",
+ "显示其余": "Show all",
+ "全部构件": "All components",
+ "32 件　·　唐代复原方案，榫卯未全部开凿": "32 components · Tang reconstruction with partial joinery",
+ "Ⅱ 暂停": "Ⅱ Pause",
+ "Ⅱ 停止": "Ⅱ Stop",
+ "☀ 日景 · N": "☀ Day · N",
+ "拖动环绕　·　F 飞行　·　G 步行　·　H 隐藏界面": "Drag to orbit · F Fly · G Walk · H Hide controls",
+ "WASD 行走　·　拖动转头　·　Shift 加速　·　R 回起点　·　Esc 退出": "WASD Walk · Drag to look · Shift Faster · R Restart · Esc Exit",
+ "WASD 飞行　·　Q 降 E 升　·　拖动转头　·　Shift 加速　·　Esc 退出": "WASD Fly · Q Down · E Up · Drag to look · Shift Faster · Esc Exit",
+ "该位置暂不能落脚，请切换步行起点": "No landing here. Choose another starting point.",
+ "步行速度，米每秒": "Walking speed in metres per second",
+ "飞行速度，米每秒": "Flight speed in metres per second"
+}
+const key='daming-language',toggle=document.querySelector('#lang')
+let en=new URLSearchParams(location.search).get('lang')
+try{en=en||localStorage.getItem(key)}catch{}
+en=en==='en'
+const originals=new WeakMap()
+function translate(s){
+ const k=s.trim()
+ if(Object.hasOwn(labels,k))return s.replace(k,labels[k])
+ return s.replace(' 米/秒',' m/s').replace('宽 × 高 × 深','W × H × D')
+ .replace(/(\d+·)(.+)/,(_,n,w)=>n+(labels[w]||w))
+ .replace(/当前位置无法落脚，已回到(.+)　·　WASD 行走/,(_,name)=>'Returned to '+(labels[name]||name)+' · WASD Walk')
+ .replace('载入失败　','Load failed · ')
+}
+function apply(node){
+ const text=node.nodeType===3
+ if(!text&&node.nodeType!==1)return
+ if(node===toggle||node.parentNode===toggle||['SCRIPT','STYLE'].includes(node.nodeName)||['SCRIPT','STYLE'].includes(node.parentNode?.nodeName))return
+ const val=text?node.data:node.getAttribute('aria-label')
+ if(val){
+  const prev=originals.get(node)
+  const src=prev?.result===val?prev.src:val
+  const result=en?translate(src):src
+  originals.set(node,{src,result})
+  if(val!==result){
+   if(text)node.data=result
+   else node.setAttribute('aria-label',result)
+  }
+ }
+ if(!text)node.childNodes.forEach(apply)
+}
+function update(){
+ try{localStorage.setItem(key,en?'en':'zh')}catch{}
+ document.documentElement.lang=en?'en':'zh-CN'
+ toggle.textContent=en?'中文':'EN'
+ toggle.lang=en?'zh-CN':'en'
+ apply(document.documentElement)
+}
+toggle.onclick=()=>{
+ en=!en
+ try{localStorage.setItem(key,en?'en':'zh')}catch{}
+ update()
+}
+update()
+new MutationObserver(events=>{
+ for(const e of events){
+  if(e.type==='childList')e.addedNodes.forEach(apply)
+  else if(e.type==='attributes')apply(e.target)
+ }
+}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-label']})
+})()
