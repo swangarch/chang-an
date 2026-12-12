@@ -1,6 +1,6 @@
 # 长安 · 大明宫
 
-[进入大明宫](https://swangarch.github.io/chang-an/) · [轻量预览](https://swangarch.github.io/chang-an/?lite=1) · [English](README.en.md)
+[进入大明宫](https://swangarch.github.io/chang-an/) · [English](README.en.md)
 
 《长安 · 大明宫》是一个基于 Three.js 的唐代宫城三维复原项目。你可以在浏览器中沿御道步入大明宫，从地面感受殿宇与台基的尺度，也可以飞到宫城上空，俯瞰朝殿、官署与北苑之间的空间关系。
 

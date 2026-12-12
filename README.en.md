@@ -1,6 +1,6 @@
 # Chang’an · Daming Palace
 
-[Enter the palace](https://swangarch.github.io/chang-an/?lang=en) · [Lightweight preview](https://swangarch.github.io/chang-an/?lang=en&lite=1) · [简体中文](README.md)
+[Enter the palace](https://swangarch.github.io/chang-an/?lang=en) · [简体中文](README.md)
 
 Chang’an · Daming Palace is an interactive reconstruction of the Tang dynasty palace complex, built with Three.js. Walk the imperial avenue to see how the halls rise above their terraces, or fly over the palace to trace the connections between the ceremonial courts, government offices and northern gardens.
 
