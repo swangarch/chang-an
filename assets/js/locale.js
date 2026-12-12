@@ -1,5 +1,8 @@
 (()=>{
 const labels={
+ "宫苑图":"Map",
+ "殿北双门":"North portals","屏后廊":"Screen passage","东西朝堂":"Audience courts","官署":"Ministries","池南廊院":"South lakeside","北苑":"North gardens","玄武门":"Xuanwu Gate",
+ "殿北东慢道":"East rear ramp","殿北西慢道":"West rear ramp","北门内廊":"Inside north portal","东朝堂":"East audience court","门下省庭院":"Chancellery courtyard","中书省庭院":"Secretariat courtyard","北苑宫街":"North avenue",
  "三出阙":"Triple towers",
  "丹凤门与三出阙":"Danfeng Gate and the paired towers",
  "按 M 开关五道城门。站在门扇行程内时会暂停，离开后继续。点三出阙看两翼母阙与子阙。灯位、门扇细节和阙楼尺度均为推演。":"M opens or closes all five gateways. Move clear of the doors to resume motion. Select Triple towers to see the stepped wings. The lighting, doors and dimensions are interpretations.",

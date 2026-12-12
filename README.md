@@ -4,11 +4,19 @@
 
 在线地址　https://swangarch.github.io/chang-an/
 
-沿御道从丹凤门走到含元殿，登上龙尾道，或飞到太液池上空看夜景。宫城用 Three.js 实时渲染。首次访问需要下载约 100 MB 场景数据，建议使用支持 WebGL 2 的桌面浏览器。
+沿御道从丹凤门走到含元殿，登上龙尾道，或飞到太液池上空看夜景。宫城用 Three.js 实时渲染。首次访问需要下载约 88 MB 场景数据，建议使用支持 WebGL 2 的桌面浏览器。
 
 [步行登阶](https://swangarch.github.io/chang-an/#walk) · [自由飞行](https://swangarch.github.io/chang-an/#fly) · [太液池夜景](https://swangarch.github.io/chang-an/#lake) · [斗栱拆解](https://swangarch.github.io/chang-an/pages/puzuo.html) · [建筑考据](https://swangarch.github.io/chang-an/pages/study.html)
 
-![含元殿东南转角](assets/images/corner.jpg)
+## 从含元殿背面开始
+
+[殿后全景](https://swangarch.github.io/chang-an/#rear) · [东慢道上殿](https://swangarch.github.io/chang-an/#walk-15) · [屏风后通廊](https://swangarch.github.io/chang-an/#walk-17) · [官署](https://swangarch.github.io/chang-an/#offices) · [北苑](https://swangarch.github.io/chang-an/#north)
+
+从东慢道向南走，穿北门后沿屏风向西，可以从另一扇北门下殿。点击「宫苑图」可选择 13 个地点。步行模式提供 24 个起点，实时巡游共 17 个镜头。
+
+![含元殿北庭与慢道](assets/images/rear-4.jpg)
+
+北门与屏后廊参考[杨鸿勋的复原研究](https://m.sohu.com/a/419447405_501362/)。新增的 63 组院落、721 处建筑单元是模型统计，含推测性布置。
 
 ## 漫游操作
 

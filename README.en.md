@@ -4,11 +4,19 @@
 
 Live site　https://swangarch.github.io/chang-an/
 
-Walk the imperial avenue from Danfeng Gate to Hanyuan Hall, climb the Dragon Tail Ramps, or fly over Taiye Pool at night. Three.js renders the palace in real time. The first visit downloads about 100 MB of scene data. A desktop browser with WebGL 2 is recommended.
+Walk the imperial avenue from Danfeng Gate to Hanyuan Hall, climb the Dragon Tail Ramps, or fly over Taiye Pool at night. Three.js renders the palace in real time. The first visit downloads about 88 MB of scene data. A desktop browser with WebGL 2 is recommended.
 
 [Walk](https://swangarch.github.io/chang-an/?lang=en#walk) · [Fly](https://swangarch.github.io/chang-an/?lang=en#fly) · [Taiye Pool at night](https://swangarch.github.io/chang-an/?lang=en#lake) · [Bracket assembly](https://swangarch.github.io/chang-an/pages/puzuo.html?lang=en) · [Architectural notes in Chinese](https://swangarch.github.io/chang-an/pages/study.html)
 
-![Southeast corner of Hanyuan Hall](assets/images/corner.jpg)
+## Behind Hanyuan Hall
+
+[North court](https://swangarch.github.io/chang-an/?lang=en#rear) · [East ramp](https://swangarch.github.io/chang-an/?lang=en#walk-15) · [Screen passage](https://swangarch.github.io/chang-an/?lang=en#walk-17) · [Ministries](https://swangarch.github.io/chang-an/?lang=en#offices) · [North gardens](https://swangarch.github.io/chang-an/?lang=en#north)
+
+Climb the east ramp, enter through the north portal and follow the passage west behind the screens. The other portal leads back down to the court. Open Map to visit 13 locations. Walking mode has 24 starting points and the guided tour has 17 shots.
+
+![Hanyuan Hall from the north](assets/images/rear-4.jpg)
+
+The twin portals and passage follow [Yang Hongxun’s interpretation](https://m.sohu.com/a/419447405_501362/). The 63 new compounds and 721 building units are model counts. Many placements are conjectural.
 
 ## Controls
 
