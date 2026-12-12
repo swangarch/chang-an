@@ -4,7 +4,7 @@
 
 Live site　https://swangarch.github.io/chang-an/
 
-Walk the imperial avenue from Danfeng Gate to Hanyuan Hall, climb the Dragon Tail Ramps, or fly over Taiye Pool at night. Three.js renders the palace in real time. The first visit downloads about 88 MB of scene data. A desktop browser with WebGL 2 is recommended.
+Walk the imperial avenue from Danfeng Gate to Hanyuan Hall, climb the Dragon Tail Ramps, or fly over Taiye Pool at night. Three.js renders the palace in real time. An interactive 2.3 MB preview appears first, followed by the full 88 MB scene. Use [preview only](https://swangarch.github.io/chang-an/?lang=en&lite=1) to defer the full download until you want to walk, fly, switch to night or take the tour. A desktop browser with WebGL 2 is recommended.
 
 [Walk](https://swangarch.github.io/chang-an/?lang=en#walk) · [Fly](https://swangarch.github.io/chang-an/?lang=en#fly) · [Taiye Pool at night](https://swangarch.github.io/chang-an/?lang=en#lake) · [Bracket assembly](https://swangarch.github.io/chang-an/pages/puzuo.html?lang=en) · [Architectural notes in Chinese](https://swangarch.github.io/chang-an/pages/study.html)
 

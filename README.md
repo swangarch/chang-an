@@ -4,7 +4,7 @@
 
 在线地址　https://swangarch.github.io/chang-an/
 
-沿御道从丹凤门走到含元殿，登上龙尾道，或飞到太液池上空看夜景。宫城用 Three.js 实时渲染。首次访问需要下载约 88 MB 场景数据，建议使用支持 WebGL 2 的桌面浏览器。
+沿御道从丹凤门走到含元殿，登上龙尾道，或飞到太液池上空看夜景。宫城用 Three.js 实时渲染。首页先显示约 2.3 MB 的可旋转三维预览，再自动加载约 88 MB 的完整场景。使用[轻量预览](https://swangarch.github.io/chang-an/?lite=1)可以手动决定何时加载完整版。步行、飞行、夜景和巡游需要完整版。建议使用支持 WebGL 2 的桌面浏览器。
 
 [步行登阶](https://swangarch.github.io/chang-an/#walk) · [自由飞行](https://swangarch.github.io/chang-an/#fly) · [太液池夜景](https://swangarch.github.io/chang-an/#lake) · [斗栱拆解](https://swangarch.github.io/chang-an/pages/puzuo.html) · [建筑考据](https://swangarch.github.io/chang-an/pages/study.html)
 
