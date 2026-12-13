@@ -4,7 +4,7 @@
 
 Chang’an · Daming Palace is an interactive reconstruction of the Tang dynasty palace complex, built with Three.js. Walk the imperial avenue to see how the halls rise above their terraces, or fly over the palace to trace the connections between the ceremonial courts, government offices and northern gardens.
 
-![Hanyuan Hall and its access ramps seen from the north court](assets/images/rear-4.jpg)
+![South facade of Hanyuan Hall and the Dragon Tail Ramps seen from the ceremonial court](assets/images/hanyuan-south.jpg)
 
 ## Explore the palace
 
